@@ -3,10 +3,10 @@ module github.com/AltairaLabs/promptarena-deploy-agentcore
 go 1.26.0
 
 require (
-	github.com/AltairaLabs/PromptKit/pkg/v2 v2.24.0
-	github.com/AltairaLabs/PromptKit/runtime/v2 v2.24.0
-	github.com/AltairaLabs/PromptKit/sdk/v2 v2.24.0
-	github.com/AltairaLabs/PromptKit/server/a2a/v2 v2.24.0
+	github.com/AltairaLabs/PromptKit/pkg/v2 v2.25.0
+	github.com/AltairaLabs/PromptKit/runtime/v2 v2.25.0
+	github.com/AltairaLabs/PromptKit/sdk/v2 v2.25.0
+	github.com/AltairaLabs/PromptKit/server/a2a/v2 v2.25.0
 	github.com/AltairaLabs/promptarena/v2 v2.9.0
 	github.com/aws/aws-sdk-go-v2 v1.48.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.21
