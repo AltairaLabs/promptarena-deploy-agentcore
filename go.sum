@@ -8,8 +8,8 @@ github.com/AltairaLabs/PromptKit/sdk/v2 v2.26.0 h1:/X1ELbDckKuHM0EMqyG196WB7pzQJ
 github.com/AltairaLabs/PromptKit/sdk/v2 v2.26.0/go.mod h1:e94EKooS905bxaACgGTNgirLewQMB8BdH5OVgmW51zo=
 github.com/AltairaLabs/PromptKit/server/a2a/v2 v2.26.0 h1:8+WXpBM11xl6zT/Nq3lzcEp/BhaU+D/6td61wZVbcuA=
 github.com/AltairaLabs/PromptKit/server/a2a/v2 v2.26.0/go.mod h1:C+tkEFIFjjj8bqNRoeeTxITh1H3I2ZjeH1svH5B7b1g=
-github.com/AltairaLabs/promptarena/v2 v2.9.0 h1:XbjrUAwI/chlDXQYRs49gAdWiqaXUS86X0qNrpHc9YU=
-github.com/AltairaLabs/promptarena/v2 v2.9.0/go.mod h1:S2UbV4oG5Ar5Ns41rIxsBolK80cZK854qt68+FwOhEg=
+github.com/AltairaLabs/promptarena/v2 v2.10.0 h1:JKPVaMHFuKAm7jRxi9k3e/V3Is3GPFg19lcvzUbOAlM=
+github.com/AltairaLabs/promptarena/v2 v2.10.0/go.mod h1:rRKMB/D9tAp8/qTurspE7ome1jKJoUmat0WOtdkwcZE=
 github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.0 h1:5H6YRLGMoC8z5aXpxqcD6FfswI8mwoVNHSecvIoazt4=
 github.com/Azure/azure-sdk-for-go/sdk/azcore v1.24.0/go.mod h1:Sk63W6X/TElfcE2BknMYg0Q9JuCpebgjnHcbs5md4NM=
 github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.15.0 h1:w3gDUJlJ0BfBsHH02DCBDwbkmMSXJqBj6nBOCo9iocY=
